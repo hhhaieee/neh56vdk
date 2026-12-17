@@ -1,0 +1,22 @@
+{
+  "id": "javdb",
+  "name": "JavDB",
+  "version": "2.0.19",
+  "description": "JavDB 有碼排行榜 · TOP250 · 分類瀏覽 · 詳情 · 演員作品 · 刷劇流 · 標題只顯示純番號(去除無碼/字幕等文字,支持032715_003等纯数字番号)",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "javdb.com",
+    "c0.jdbstatic.com"
+  ],
+  "baseUrl": "https://javdb.com",
+  "capabilities": [
+    "search",
+    "suggestions",
+    "recommendations",
+    "rankings",
+    "account"
+  ],
+  "continuousFeed": true
+}
